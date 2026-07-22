@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+
+.env
+*.env
+win.env
+
+__pycache__/
+*.pyc
+*.pyo
+
+*.log
+*.tmp
+
+.vscode/
+.idea/
